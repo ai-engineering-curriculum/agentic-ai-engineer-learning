@@ -39,16 +39,16 @@ Each row is a sibling org: what you hand them, what they hand you, and the role 
 
 | Org | You hand them | They hand you | Your nearest counterpart |
 |-----|---------------|---------------|--------------------------|
-| AI Workforce | Tools, agents, and integrations that fit how people actually work, with sensible defaults and guardrails | Workflow requirements and failure reports from daily use, which tell builders what to fix and what to build next | [AI-Augmented Product Manager](https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-learning) |
+| AI Workforce | Tools, agents, and integrations that fit how people actually work, with sensible defaults and guardrails | Workflow requirements and failure reports from daily use, which tell builders what to fix and what to build next | [AI-Augmented Consultant](https://github.com/ai-workforce-curriculum/ai-augmented-consultant-learning) |
 | AI Startup | Working features, honest demos, and a clear picture of what the product can promise customers today | Prioritized customer problems, what's been promised, and what 'good enough to ship' means for this market | [Founding CPO / Head of Product](https://github.com/ai-startup-curriculum/cpo-curriculum) |
-| AI Governance | System descriptions, eval results, and guardrail designs for each AI feature, plus incident reports when something goes wrong | Risk tiers, guardrail requirements, and red-team findings to fix before (and after) launch | [AI Privacy Engineer](https://github.com/ai-governance-curriculum/ai-privacy-engineer-learning) |
+| AI Governance | System descriptions, eval results, and guardrail designs for each AI feature, plus incident reports when something goes wrong | Risk tiers, guardrail requirements, and red-team findings to fix before (and after) launch | [AI Agent Governance Engineer](https://github.com/ai-governance-curriculum/ai-agent-governance-engineer-learning) |
 | ML Engineering | Real failure cases and task data from production, which tell them where a fine-tune or a different model would actually help | Models, fine-tunes, and embeddings with documented strengths, failure modes, and benchmark results on relevant tasks | [AI Data Engineer](https://github.com/ml-engineering-curriculum/ai-data-engineer-learning) |
 | AI Infrastructure | Traffic shapes, latency budgets, and model-mix requirements, so capacity and routing match how the product actually calls models | Serving endpoints with known latency, throughput, rate limits, and cost per call, plus the telemetry to debug them | [AI/ML Platform Engineer](https://github.com/AI-Infra-Curriculum/ai-infra-ml-platform-learning) |
 
 ## Your ladder
 
 - **Before this role:** [Agentic AI Developer](https://github.com/ai-engineering-curriculum/agentic-ai-developer-learning)
-- **Alongside it (same level):** [AI Evaluation Engineer](https://github.com/ai-engineering-curriculum/ai-eval-engineer-learning), [Applied AI Engineer](https://github.com/ai-engineering-curriculum/applied-ai-engineer-learning), [RAG & Retrieval Engineer](https://github.com/ai-engineering-curriculum/rag-engineer-learning)
+- **Alongside it (same level):** [AI Evaluation Engineer](https://github.com/ai-engineering-curriculum/ai-eval-engineer-learning), [Applied AI Engineer](https://github.com/ai-engineering-curriculum/applied-ai-engineer-learning), [Context Engineer](https://github.com/ai-engineering-curriculum/context-engineer-learning), [RAG & Retrieval Engineer](https://github.com/ai-engineering-curriculum/rag-engineer-learning)
 - **After this role:** [Forward Deployed AI Engineer](https://github.com/ai-engineering-curriculum/forward-deployed-engineer-learning), [Voice & Multimodal Agent Engineer](https://github.com/ai-engineering-curriculum/voice-agent-engineer-learning)
 
 ## Scenario: One model upgrade, six orgs
